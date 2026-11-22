@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const pages = ['keydog-index.html', 'purerec-index.html', 'zipfox-index.html', 'terms.html'];
+const pages = ['keydog-index.html', 'purerec-index.html', 'zipfox-index.html', 'goback-index.html', 'terms.html'];
 const errors = [];
 const idsByPath = new Map();
 const voidTags = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
